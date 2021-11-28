@@ -1,0 +1,1 @@
+Welcome to the GDTypesafe wiki! Please read the [README](https://github.com/xaltaq/GDTypesafe/README.md) to start.
